@@ -3,7 +3,7 @@
 ប្រព័ន្ធគ្រប់គ្រងកសិដ្ឋានបែប Multi-Tenant (React + Vite / Express / MariaDB)
 
 ## Pages
-- [Database Schema and Multi-Tenancy](https://github.com/gghg52405-source/farm-management-system/wiki/Database-Schema-and-Multi-Tenancy)
+- [Database Schema and Multi-Tenancy](https://github.com/gghg52405-source/farm-management-system/wiki/Database%E2%80%90Schema%E2%80%90and%E2%80%90Multi%E2%80%90Tenancy)
 - [Authentication and API Routes](https://github.com/gghg52405-source/farm-management-system/wiki/Authentication-and-API-Routes)
 - [Application Testing Checklist](https://github.com/gghg52405-source/farm-management-system/wiki/Application-Testing-Checklist)
 
